@@ -1,6 +1,6 @@
 class PassFail {
     public static void main(String[] args) {
-        int marks = 25;
+        int marks = 45;
 
         if (marks >= 35) {
             System.out.println("Pass");
