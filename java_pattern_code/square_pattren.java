@@ -16,3 +16,4 @@ class squarepattern{
  *  *  *  *  *  * 
  *  *  *  *  *  * 
 */
+// commit
