@@ -1,4 +1,4 @@
-class multiplication{
+class multiplication {
 
 int a = 7;
 int b = 9;
@@ -15,3 +15,4 @@ public static void main(String[]args){
 }
 
 }
+// commit
